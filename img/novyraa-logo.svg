@@ -1,0 +1,16 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <!-- Left diagonal stripe (light blue) -->
+  <polygon points="60,80 80,50 120,100 100,130" fill="#2563eb"/>
+  
+  <!-- Right diagonal stripe (dark blue) -->
+  <polygon points="100,50 140,80 120,110 80,80" fill="#1e3a8a"/>
+  
+  <!-- Left vertical section -->
+  <polygon points="60,80 80,50 80,130 60,160" fill="#3b82f6"/>
+  
+  <!-- Right vertical section -->
+  <polygon points="120,50 140,80 140,160 120,130" fill="#1e40af"/>
+  
+  <!-- Shadow/depth effect -->
+  <polygon points="100,130 120,100 120,130" fill="#0f2a7a" opacity="0.3"/>
+</svg>
