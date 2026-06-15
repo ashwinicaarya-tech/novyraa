@@ -178,7 +178,7 @@ require_once('include/header.php');
 <section class="sp" style="background:var(--bg2)">
     <div class="container">
         <div class="text-center mb-5 rv">
-            <span class="slbl">THE PEOPLE BEHIND NOVYRAA</span>
+            <span class="slbl">MEET NOVYRAA</span>
             <h2 class="stitle mb-3">The team behind <span class="gt">Novyraa</span></h2>
             <p class="ssub mx-auto mb-4" style="max-width:500px;font-size:1.1rem">Real experts. Real experience. Real results.</p>
         </div>
