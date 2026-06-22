@@ -61,7 +61,7 @@
             </div>
             <div class="col-6 col-md-2 fcol">
                 <h5>Product</h5>
-                <a href="features.php">Features</a><a href="integrations.php">Integrations</a><a href="pricing.php">Pricing</a><a href="#">Changelog</a><a href="#">Status</a>
+                <a href="features.php">Features</a><a href="pricing.php">Pricing</a><a href="#">Changelog</a><a href="#">Status</a>
             </div>
             <div class="col-6 col-md-2 fcol">
                 <h5>Resources</h5>
@@ -83,6 +83,8 @@
 
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- jQuery (required by Magnific Popup) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <!-- AOS JS -->
 <script src="js/aos.js"></script>
 <!-- Swiper JS -->

@@ -16,7 +16,7 @@ define('DB_PASS', '');
 define('DB_NAME', 'novyraa');
 
 // Application URLs
-define('APP_URL', 'http://localhost/novyraa
+define('APP_URL', 'http://localhost/novyraa');
 define('SITE_URL', APP_URL);
 
 // Security Settings
@@ -62,4 +62,3 @@ if (APP_ENVIRONMENT === 'development') {
 // Set default timezone
 date_default_timezone_set('UTC');
 
-?>

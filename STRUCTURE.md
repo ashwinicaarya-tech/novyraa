@@ -9,7 +9,6 @@ novyraa/
 ├── index.php                 # Home page (Hero + Social Proof)
 ├── features.php             # Features, Problem, How it Works
 ├── pricing.php              # Pricing, FAQ, Testimonials
-├── integrations.php         # Integrations & Partnerships
 ├── faq.php                  # Frequently Asked Questions + Testimonials
 ├── how-it-works.php         # Step-by-step process
 ├── testimonials.php         # Customer success stories
@@ -36,7 +35,6 @@ novyraa/
 │   ├── proof.php           # Social proof section
 │   ├── features.php        # Features section
 │   ├── how_it_works.php    # How it works section
-│   ├── integrations.php    # Integrations section
 │   ├── pricing.php         # Pricing plans section
 │   ├── testimonials.php    # Customer testimonials section
 │   ├── faq.php             # FAQ section
@@ -69,7 +67,6 @@ Include files contain reusable sections that are composed into pages, keeping co
 - **index.php** - Home page with hero section and social proof
 - **features.php** - Product features, problem statement, and how it works
 - **pricing.php** - Pricing tiers, FAQ, and testimonials
-- **integrations.php** - Partner integrations and call to action
 - **faq.php** - Frequently asked questions with testimonials
 - **how-it-works.php** - 3-step onboarding process with features
 - **testimonials.php** - Customer success stories
@@ -88,7 +85,6 @@ Include files contain reusable sections that are composed into pages, keeping co
 - **proof.php** - Social proof statistics and logos
 - **features.php** - 6 main product features
 - **how_it_works.php** - 3-step onboarding process
-- **integrations.php** - Partner integrations display
 - **pricing.php** - Pricing tiers (Starter, Pro, Enterprise)
 - **testimonials.php** - Customer success stories
 - **faq.php** - Frequently asked questions

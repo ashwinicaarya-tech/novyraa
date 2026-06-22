@@ -27,25 +27,35 @@ function toggleTheme() {
     // Update charts
     updateChartColors();
 }
-document.getElementById('thbtn').addEventListener('click', toggleTheme);
+const themeBtn = document.getElementById('thbtn');
+if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
 
 /*  NAVBAR  */
-window.addEventListener('scroll', () => document.getElementById('nbar').classList.toggle('scr', scrollY > 40));
+const navBar = document.getElementById('nbar');
+if (navBar) {
+    window.addEventListener('scroll', () => navBar.classList.toggle('scr', scrollY > 40));
+}
 let mbOpen = false;
-document.getElementById('mbtog').addEventListener('click', () => {
-    mbOpen = !mbOpen;
-    document.getElementById('mbmenu').classList.toggle('open', mbOpen);
-    document.getElementById('barIcon').style.display = mbOpen ? 'none' : 'inline';
-    document.getElementById('xIcon').style.display = mbOpen ? 'inline' : 'none';
-});
-document.querySelectorAll('#mbmenu a, #mbmenu button').forEach(el =>
-    el.addEventListener('click', () => {
-        mbOpen = false;
-        document.getElementById('mbmenu').classList.remove('open');
-        document.getElementById('barIcon').style.display = 'inline';
-        document.getElementById('xIcon').style.display = 'none';
-    })
-);
+const menuToggle = document.getElementById('mbtog');
+const mobileMenu = document.getElementById('mbmenu');
+const barIcon = document.getElementById('barIcon');
+const xIcon = document.getElementById('xIcon');
+if (menuToggle && mobileMenu && barIcon && xIcon) {
+    menuToggle.addEventListener('click', () => {
+        mbOpen = !mbOpen;
+        mobileMenu.classList.toggle('open', mbOpen);
+        barIcon.style.display = mbOpen ? 'none' : 'inline';
+        xIcon.style.display = mbOpen ? 'inline' : 'none';
+    });
+    document.querySelectorAll('#mbmenu a, #mbmenu button').forEach(el =>
+        el.addEventListener('click', () => {
+            mbOpen = false;
+            mobileMenu.classList.remove('open');
+            barIcon.style.display = 'inline';
+            xIcon.style.display = 'none';
+        })
+    );
+}
 
 /*  REVEAL  */
 const rvObs = new IntersectionObserver(
@@ -59,30 +69,36 @@ const rvObs = new IntersectionObserver(
 document.querySelectorAll('.rv').forEach(el => rvObs.observe(el));
 
 /*  VIDEO POPUP  */
-$('.vidpop').magnificPopup({
-    type: 'iframe',
-    iframe: {
-        patterns: {
-            youtube: {
-                index: 'youtube.com/',
-                id: 'v=',
-                src: 'https://www.youtube.com/embed/%id%?autoplay=1&rel=0'
+if (window.jQuery && window.jQuery.fn && window.jQuery.fn.magnificPopup) {
+    $('.vidpop').magnificPopup({
+        type: 'iframe',
+        iframe: {
+            patterns: {
+                youtube: {
+                    index: 'youtube.com/',
+                    id: 'v=',
+                    src: 'https://www.youtube.com/embed/%id%?autoplay=1&rel=0'
+                }
             }
-        }
-    },
-    mainClass: 'mfp-fade',
-    removalDelay: 160
-});
+        },
+        mainClass: 'mfp-fade',
+        removalDelay: 160
+    });
+}
 
 /*  PRICING TOGGLE  */
-document.getElementById('ptog').addEventListener('change', function() {
-    const y = this.checked;
-    document.getElementById('ptogThumb').style.transform = y ? 'translateX(24px)' : 'translateX(0)';
-    document.querySelectorAll('.pv').forEach(el => el.textContent = y ? el.dataset.y : el.dataset.m);
-    document.querySelectorAll('.pper').forEach((el, i) => {
-        if (i < 2) el.textContent = y ? 'per month, billed yearly' : 'per month, billed monthly';
+const pricingToggle = document.getElementById('ptog');
+const pricingThumb = document.getElementById('ptogThumb');
+if (pricingToggle && pricingThumb) {
+    pricingToggle.addEventListener('change', function() {
+        const y = this.checked;
+        pricingThumb.style.transform = y ? 'translateX(24px)' : 'translateX(0)';
+        document.querySelectorAll('.pv').forEach(el => el.textContent = y ? el.dataset.y : el.dataset.m);
+        document.querySelectorAll('.pper').forEach((el, i) => {
+            if (i < 2) el.textContent = y ? 'per month, billed yearly' : 'per month, billed monthly';
+        });
     });
-});
+}
 
 /*  AUTH FUNCTIONS  */
 function swTab(t) {

@@ -16,7 +16,6 @@ require_once('include/header.php');
 
 <?php require_once('include/features.php'); ?>
 
-<?php require_once('include/integrations.php'); ?>
 
 <?php require_once('include/cta.php'); ?>
 

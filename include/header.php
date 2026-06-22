@@ -43,7 +43,6 @@
                         <a href="index.php" class="nav-link">Home</a>
                         <a href="about.php" class="nav-link">About</a>
                         <a href="features.php" class="nav-link">Features</a>
-                        <!-- <a href="integrations.php" class="nav-link">Integrations</a> -->
                         <a href="pricing.php" class="nav-link">Pricing</a>
 
                     </div>
@@ -68,7 +67,6 @@
         </nav>
         <div id="mbmenu">
             <a href="features.php" class="nav-link d-block py-3 border-bottom" style="border-color:var(--bd)!important">Features</a>
-            <a href="integrations.php" class="nav-link d-block py-3 border-bottom" style="border-color:var(--bd)!important">Integrations</a>
             <a href="pricing.php" class="nav-link d-block py-3 border-bottom" style="border-color:var(--bd)!important">Pricing</a>
             <a href="faq.php" class="nav-link d-block py-3 border-bottom" style="border-color:var(--bd)!important">FAQ</a>
             <a href="about.php" class="nav-link d-block py-3">About</a>

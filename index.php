@@ -34,7 +34,7 @@ require_once('include/header.php');
 
 <?php require_once('include/blog.php'); ?>
 
-<?php //require_once('include/faq.php'); 
+<?php require_once('include/faq.php'); 
 ?>
 
 <!-- Dashboard Section (Hidden by default) -->
@@ -53,7 +53,6 @@ require_once('include/header.php');
             <button class="db-nl" onclick="dbNav('analytics',this)"><i class="fa-solid fa-chart-line"></i> Analytics</button>
             <button class="db-nl" onclick="dbNav('automations',this)"><i class="fa-solid fa-bolt"></i> Automations</button>
             <div class="db-nav-section">Workspace</div>
-            <button class="db-nl" onclick="dbNav('integrations',this)"><i class="fa-solid fa-plug"></i> Integrations</button>
             <button class="db-nl" onclick="dbNav('settings',this)"><i class="fa-solid fa-gear"></i> Settings</button>
         </div>
         <div class="db-bottom">

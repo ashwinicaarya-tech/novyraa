@@ -20,7 +20,7 @@
                         <i class="fa-brands fa-whatsapp"></i>
                     </div>
                     <h3 class="fs-5 fw-semibold mb-2">WhatsApp AI Chat</h3>
-                    <p style="font-size:.875rem;color:var(--tx2)">Talk to every customer, automatically, on the platform they already use.</p>
+                    <p style="font-size:.875rem;color:var(--tx2)">WhatsApp AI chatbot for business — automate customer service, lead qualification, and appointment booking 24/7 on WhatsApp Business API.</p>
                 </div>
             </div>
 
@@ -31,7 +31,7 @@
                         <i class="fa-solid fa-megaphone"></i>
                     </div>
                     <h3 class="fs-5 fw-semibold mb-2">Business Promotion</h3>
-                    <p style="font-size:.875rem;color:var(--tx2)">AI-powered campaigns that reach the right people at the right time.</p>
+                    <p style="font-size:.875rem;color:var(--tx2)">AI-powered digital marketing for small business — automated ad campaigns, audience targeting, and lead generation that lowers your cost per lead.</p>
                 </div>
             </div>
 
@@ -42,7 +42,7 @@
                         <i class="fa-solid fa-phone"></i>
                     </div>
                     <h3 class="fs-5 fw-semibold mb-2">AI Voice Calling</h3>
-                    <p style="font-size:.875rem;color:var(--tx2)">Never miss a lead. Our AI handles calls 24/7 so you don't have to.</p>
+                    <p style="font-size:.875rem;color:var(--tx2)">AI voice agent for business calls — 24/7 automated phone answering, appointment scheduling, and missed call recovery for service businesses.</p>
                 </div>
             </div>
 
@@ -53,7 +53,7 @@
                         <i class="fa-solid fa-map-location-dot"></i>
                     </div>
                     <h3 class="fs-5 fw-semibold mb-2">GEO / AEO Optimisation</h3>
-                    <p style="font-size:.875rem;color:var(--tx2)">Get found on Google and AI search engines like ChatGPT and Gemini.</p>
+                    <p style="font-size:.875rem;color:var(--tx2)">Local SEO and AI search optimisation (GEO/AEO) — rank higher on Google Maps, get cited by ChatGPT and Gemini, and dominate "near me" searches in your city.</p>
                 </div>
             </div>
 
@@ -64,7 +64,7 @@
                         <i class="fa-solid fa-globe"></i>
                     </div>
                     <h3 class="fs-5 fw-semibold mb-2">Website Builder</h3>
-                    <p style="font-size:.875rem;color:var(--tx2)">Professional websites launched fast — without designers or developers.</p>
+                    <p style="font-size:.875rem;color:var(--tx2)">Professional business website design and development — mobile-first, SEO-ready websites built fast for small businesses and startups.</p>
                 </div>
             </div>
 
@@ -75,7 +75,7 @@
                         <i class="fa-solid fa-robot"></i>
                     </div>
                     <h3 class="fs-5 fw-semibold mb-2">Custom AI Agent</h3>
-                    <p style="font-size:.875rem;color:var(--tx2)">A digital employee that works around the clock, never calls in sick.</p>
+                    <p style="font-size:.875rem;color:var(--tx2)">Custom AI agent for business — a trained digital employee that automates customer support, lead follow-up, and repetitive tasks across every channel.</p>
                 </div>
             </div>
         </div>

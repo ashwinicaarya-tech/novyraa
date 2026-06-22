@@ -8,7 +8,6 @@ HOME (index.php)
 │   ├── Problem Statement
 │   ├── Features List (6 items)
 │   └── How It Works
-├── Integrations → integrations.php
 │   ├── 6 Integration Partners
 │   └── CTA
 ├── Pricing → pricing.php
@@ -52,9 +51,6 @@ HOME (index.php)
 - **Content:** 3 pricing tiers (Starter/Pro/Enterprise), Q&A, customer reviews
 - **CTA:** Get Started / Talk to Sales
 
-### Integrations Page (integrations.php)
-- **URL:** `/integrations.php`
-- **Sections:** Integrations, CTA
 - **Content:** 6 major integration partners (Slack, Notion, Discord, GitHub, Zapier, Google Drive)
 - **CTA:** Ready to automate?
 
@@ -92,7 +88,6 @@ HOME (index.php)
 
 **Product Section:**
 - Features → features.php
-- Integrations → integrations.php
 - Pricing → pricing.php
 - Changelog → #
 - Status → #
@@ -130,7 +125,6 @@ HOME (index.php)
 1. Home (index.php)
 2. About (about.php) - Learn about company
 3. Features (features.php) - What do they offer
-4. Integrations (integrations.php) - Tools that work
 5. Testimonials (testimonials.php) - Social proof
 6. FAQ (faq.php) - Get answers
 7. Pricing (pricing.php) - Plan options
